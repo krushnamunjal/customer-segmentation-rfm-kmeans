@@ -1,0 +1,22 @@
+[project]
+name = "segmentation-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.6.0",
+    "pandas>=3.1.2",
+    "plotly>=7.3.0",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+    "streamlit>=1.69.0",
+]
+
+[project.scripts]
+segmentation-app = "segmentation_app:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
