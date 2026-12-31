@@ -30,3 +30,6 @@ Then upload the dataset (.xlsx or .csv) in the sidebar.
 
 ## Tools
 Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Plotly, Streamlit
+
+<img width="1917" height="912" alt="image" src="https://github.com/user-attachments/assets/dbe37f14-989f-4ba7-9387-f764cc4ced33" />
+
